@@ -35,6 +35,12 @@
                     <div class="CDcase" id="CDcase"></div>
                 </div>
 
+                <div>
+                    Int :<progress max="100" value="90">90%> </progress><br>
+                    Cur :<progress max="100" value="100">100%> </progress><br>
+                    Pat :<progress max="100" value="40">40%> </progress>
+                </div>
+
             </div>
             
             
@@ -54,5 +60,16 @@
             </div>
         </div> -->
 
-        <iframe src="menu.html" style="width: 100%; height: 8rem; overflow: hidden; max-width: 100vw; margin: 0px;" frameBorder="0" scrolling="no" ></iframe>
+        <iframe id="menuiFrame" src="menu.html" style="width: 100%; height: 8rem; overflow: hidden; max-width: 100vw; margin: 0px;" frameBorder="0" scrolling="no" ></iframe>
+
+
+        <div class="hidden" id="songFrameContain"></div>
+        
+        
+
+        <!-- SPOTIFY URI = spotify:track:1L6ymppWvonsBdQhuBLaJS -->
+        <script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+        <script src="secretlogic.js"></script>
+
+
     </body>

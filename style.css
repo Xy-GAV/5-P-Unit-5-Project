@@ -42,6 +42,13 @@ p{
   font-style: normal;
 }
 
+.hidden{
+  position: absolute;
+  visibility: hidden;
+  z-index: -1000000;
+}
+
+
 /* -----------------END OF GENERALS----------------- */
 
 #frontTriContain{
@@ -90,6 +97,8 @@ p{
   background-color: transparent;
   width: 20rem;
   height: 30rem;
+  flex-direction: column;
+  gap: 2rem;
 
 }
 
@@ -126,10 +135,17 @@ p{
   background-image: url(https://img.youtube.com/vi/inRXBlYgMGI/mqdefault.jpg);
   filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.379));
   transform: translate(-2rem);
+
+  animation-name: slideinAnimation;
+  animation-duration: 1s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 .CDcase:hover{
-  animation-name: slideAnimation;
+  animation-name: slideoutAnimation;
   animation-duration: 1s;
   animation-timing-function: ease;
   animation-iteration-count: 1;
@@ -138,11 +154,36 @@ p{
   
 }
 
-@keyframes slideAnimation {
+@keyframes slideoutAnimation {
   0% {}
   100% { transform: translateX(-.3rem)}
 }
 
+@keyframes slideinAnimation {
+  0% {transform: translateX(-.3rem)}
+  100% { transform: translateX()}
+}
+
+progress{
+  background-color: black;
+  /* -webkit-appearance: none; */
+  accent-color: yellow;
+  height: 1rem;
+  width: 15rem;
+  border-radius: 10px;
+  border-width: 10px;
+}
+
+progress::-webkit-progress-bar{
+  background-color: black;
+  border-radius: 10px;
+  border-width: 10px;
+}
+
+progress::-webkit-progress-value{
+  background-color: yellow;
+  border-radius: 10px;
+}
 
 
 /* -----------------END OF Character styling----------------- */
@@ -205,7 +246,7 @@ p{
 
 /* -----------------------------------NAV BAR------------------------------------------- */
 
-iframe{
+#menuiFrame{
   z-index: 10000;
   position: relative;
 }
