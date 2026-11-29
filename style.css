@@ -48,6 +48,9 @@ p{
   z-index: -1000000;
 }
 
+@view-transition {
+  navigation: auto;
+}
 
 /* -----------------END OF GENERALS----------------- */
 
