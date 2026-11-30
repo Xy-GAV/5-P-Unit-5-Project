@@ -3,6 +3,12 @@
   src: url(Canon-Regular.ttf);
 }
 
+.space-grotesk-bold {
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
 
 .space-grotesk-regular {
   font-family: "Space Grotesk", sans-serif;
@@ -48,8 +54,14 @@ p{
   z-index: -1000000;
 }
 
-@view-transition {
+@media (prefers-reduced-motion: no-preference){
+  @view-transition {
   navigation: auto;
+}
+}
+
+::view-transition-group(NavBar){
+  animation: none;
 }
 
 /* -----------------END OF GENERALS----------------- */
@@ -92,13 +104,12 @@ p{
 }
 
 #trinketContainer{
+  width:fit-content;
   right: 2rem;
   margin-top: 8rem;
   position: fixed;
   display: flex;
-  /* background-color: gray; */
   background-color: transparent;
-  width: 20rem;
   height: 30rem;
   flex-direction: column;
   gap: 2rem;
@@ -167,27 +178,42 @@ p{
   100% { transform: translateX()}
 }
 
-progress{
+.progressContainer{
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.progress{
+  width: 10rem;
+  background-color: rgb(238, 255, 0);
+  height: 3rem;
+  border-radius: 30px 0px 0px 30px;
+  clip-path: polygon(0% 100%, 0% 0%, 90% 0%, 100% 100%);
+  margin-left: .5rem;
+
+}
+
+.progressOutline{
+  width:20rem;
+  height: 4rem;
+  border-radius: 30px;
   background-color: black;
-  /* -webkit-appearance: none; */
-  accent-color: yellow;
-  height: 1rem;
-  width: 15rem;
-  border-radius: 10px;
-  border-width: 10px;
+  display: flex;
+  align-content: center;
+  justify-content: left;
+  flex-wrap: wrap;
 }
 
-progress::-webkit-progress-bar{
-  background-color: black;
-  border-radius: 10px;
-  border-width: 10px;
+.progressTxt{
+  font-size: 2.5rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
 }
-
-progress::-webkit-progress-value{
-  background-color: yellow;
-  border-radius: 10px;
-}
-
 
 /* -----------------END OF Character styling----------------- */
 
@@ -250,6 +276,7 @@ progress::-webkit-progress-value{
 /* -----------------------------------NAV BAR------------------------------------------- */
 
 #menuiFrame{
+  view-transition-name: NavBar;
   z-index: 10000;
   position: relative;
 }
