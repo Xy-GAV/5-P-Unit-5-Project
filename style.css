@@ -228,8 +228,10 @@ p{
 }
 
 ::-webkit-input-placeholder{
-  color: rgb(34, 93, 255);
+  color: rgb(255, 208, 1);
+  
 }
+
 /* :-moz-placeholder ::-moz-placeholder :-ms-input-placeholder */
 
 #introcontainer{
@@ -271,6 +273,32 @@ p{
 
 #countdown{
   font-size: 5rem;
+}
+
+/* -----------------------------------Query------------------------------------------- */
+
+h2{
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 10rem;
+}
+
+#queryInputContainer{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#Qtextinput{
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 10rem;
 }
 
 /* -----------------------------------NAV BAR------------------------------------------- */
