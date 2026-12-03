@@ -3,6 +3,7 @@ const Qtextinput = document.getElementById("Qtextinput")
 
 let name = " "
 let activeChara = " "
+let recognized = false
 
 
 let Qplaceholder = [
@@ -33,27 +34,32 @@ function submitfunc(){
 
 function changeScene(){
   if(name.toLowerCase()==="hypothesis" || name.toLowerCase()==="hypothesis sol" || name.toLowerCase()==="hypothesis, sol"){
-
+    recognized = true
     activeChara = "Hypothesis"
     console.log("Hype scene")
+    
   }
   else if(name.toLowerCase()==="cardinal" || name.toLowerCase()==="cardinal direction" || name.toLowerCase()==="cardinal direction, pol" || name.toLowerCase()==="son of polaris"){
-
+    recognized = true
     activeChara = "Cardinal Direction"
     console.log("Cardinal scene")
   }
   else{
     activeChara = " ";
+    recognized = false
   }
+  console.log(recognized)
 }
+
+
 if(queryInputContainer.style.display != "none"){
     changePlaceHolder()
 }   
 
-addEventListener("mousemove", (event) => {
-  console.log("move")
+// addEventListener("mousemove", (event) => {
+//   console.log("move")
 
-})
+// })
 
 
 
