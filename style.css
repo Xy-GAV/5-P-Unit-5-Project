@@ -229,7 +229,19 @@ p{
 
 ::-webkit-input-placeholder{
   color: rgb(255, 208, 1);
-  
+  animation-name: fadeinfadeout;
+  animation-duration: 3s;
+  animation-timing-function: ease;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-fill-mode: both;
+}
+
+@keyframes fadeinfadeout{
+  0%{opacity: 0;}
+  30%{opacity: 100}
+  70%{opacity:100}
+  100%{opacity: 0;}
 }
 
 /* :-moz-placeholder ::-moz-placeholder :-ms-input-placeholder */

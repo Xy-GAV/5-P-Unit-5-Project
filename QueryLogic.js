@@ -1,6 +1,9 @@
 const queryInputContainer = document.getElementById("queryInputContainer")
 const Qtextinput = document.getElementById("Qtextinput")
 
+let name = " "
+let activeChara = " "
+
 
 let Qplaceholder = [
   "Person",
@@ -12,6 +15,11 @@ let Qplaceholder = [
 ]
 
 
+$("#Qtextinput").on('keyup', function (e) {
+    if (e.key === 'Enter' || e.keyCode === 13) {
+        submitfunc();
+    }
+});
 
 function submitfunc(){
   name = document.getElementById("Qtextinput").value;
@@ -38,29 +46,34 @@ function changeScene(){
     activeChara = " ";
   }
 }
-
-
-
 if(queryInputContainer.style.display != "none"){
     changePlaceHolder()
-}
+}   
+
+addEventListener("mousemove", (event) => {
+  console.log("move")
+
+})
+
+
 
 function changePlaceHolder(){
 
   let i = 0
+  console.log(i)
 
     const IntervalID = setInterval(function(){
 
-      if(i <= Qplaceholder.length){
+      if(i < Qplaceholder.length-1){
         i++;
         Qtextinput.placeholder = Qplaceholder[i]
-        console.log(i)
+        
       }
       else{
         i=0;
         Qtextinput.placeholder = Qplaceholder[i]
       }
 
-    },1000);
+    },3000);
 
 }
