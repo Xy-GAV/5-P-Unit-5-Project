@@ -277,6 +277,14 @@ p{
 
 /* -----------------------------------Query------------------------------------------- */
 
+.whiteBackground{
+  position: absolute;
+  height:100vh;
+  width: 100vw;
+  background-color: white;
+  z-index: -1;
+}
+
 h2{
   font-family: "Space Grotesk", sans-serif;
   font-optical-sizing: auto;
@@ -302,8 +310,11 @@ h2{
 }
 
 .greySideBar{
+  padding-top:18rem;
+  padding-left:4rem;
+  position: absolute;
   height: 100vh;
-  width: 20vw;
+  width: 30vw;
   position: absolute;
   background-color: black;
   color: yellow;
@@ -314,8 +325,12 @@ h2{
   font-size: 4rem;
 }
 
+.bold{
+  font-weight: 600;
+}
+
 .blackTxtPrompt{
-  height: 20vh;
+  height: 30vh;
   width:100vw;
   position:absolute;
   bottom:0;
@@ -326,8 +341,18 @@ h2{
 }
 
 .QnameHolder{
-  color:white;
+  position: absolute;
+  z-index: 10;
+  margin-left:4rem;
+
+
+  color: white;
   mix-blend-mode: difference;
+  font-size: 15rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
 
 }
 
