@@ -1,4 +1,17 @@
 const queryInputContainer = document.getElementById("queryInputContainer")
+const Qtextinput = document.getElementById("Qtextinput")
+
+
+let Qplaceholder = [
+  "Person",
+  "Place",
+  "Thing",
+  "e.g: Thing, Tai!",
+  "e.g: Planet, Terra Firma!"
+
+]
+
+
 
 function submitfunc(){
   name = document.getElementById("Qtextinput").value;
@@ -28,13 +41,26 @@ function changeScene(){
 
 
 
-// if(queryInputContainer.style != "none"){
-    
-// }
+if(queryInputContainer.style.display != "none"){
+    changePlaceHolder()
+}
 
-// function changePlaceHolder (){
+function changePlaceHolder(){
 
-//     const IntervalID = setInterval(function){
+  let i = 0
 
-//     }
-// }
+    const IntervalID = setInterval(function(){
+
+      if(i <= Qplaceholder.length){
+        i++;
+        Qtextinput.placeholder = Qplaceholder[i]
+        console.log(i)
+      }
+      else{
+        i=0;
+        Qtextinput.placeholder = Qplaceholder[i]
+      }
+
+    },1000);
+
+}

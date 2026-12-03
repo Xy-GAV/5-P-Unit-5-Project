@@ -310,7 +310,7 @@ h2{
 }
 
 .greySideBar{
-  padding-top:18rem;
+  padding-top:clamp(5rem,10vw,18rem);
   padding-left:4rem;
   position: absolute;
   height: 100vh;
@@ -322,7 +322,7 @@ h2{
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  font-size: 4rem;
+  font-size: clamp(2rem,4vw,4rem);
 }
 
 .bold{
@@ -340,7 +340,7 @@ h2{
   background: linear-gradient(0deg,rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.66) 100%);
 }
 
-.QnameHolder{
+.QueryTitle{
   position: absolute;
   z-index: 10;
   margin-left:4rem;
@@ -348,7 +348,7 @@ h2{
 
   color: white;
   mix-blend-mode: difference;
-  font-size: 15rem;
+  font-size: clamp(3rem, 7vw, 12rem);
   font-family: "Space Grotesk", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
