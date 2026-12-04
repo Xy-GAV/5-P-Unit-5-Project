@@ -1,3 +1,4 @@
+
 @font-face {
   font-family: Canon;
   src: url(Canon-Regular.ttf);
@@ -366,6 +367,54 @@ h2{
   font-weight: 400;
   font-style: normal;
 
+}
+
+.bigSubmitButton{
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 8rem;
+  background-color: transparent;
+  border: 0px;
+  letter-spacing: 2rem;
+  color:blue;
+  margin-left: 5rem;
+}
+
+.minimalistButton{
+  margin-bottom: 2rem;
+  text-align: left;
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-size: 3rem;
+  background-color: transparent;
+  border: 0px;
+  color:blue;
+}
+
+.minimalistButtonContainer{
+  margin-left: 5rem;
+  width: 8rem;
+  height: 10rem;
+}
+
+.QcornerText{
+  position: absolute;
+  bottom:20rem;
+  right: 5rem;
+  width: 50rem;
+  height:10rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-size: 3rem;
+  background-color: transparent;
+  border: 0px;
+  color:blue;
 }
 
 /* -----------------------------------NAV BAR------------------------------------------- */
