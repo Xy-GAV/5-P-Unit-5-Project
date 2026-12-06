@@ -1,5 +1,6 @@
 const queryInputContainer = document.getElementById("queryInputContainer")
 const Qtextinput = document.getElementById("Qtextinput")
+const QInputPlaceholder = document.getElementById("QInputPlaceholder")
 
 let name = " "
 let activeChara = " "
@@ -7,11 +8,12 @@ let recognized = false
 
 
 let Qplaceholder = [
+  "Enter Query",
   "Person",
   "Place",
   "Thing",
-  "e.g: Thing, Tai!",
-  "e.g: Planet, Terra Firma!"
+  "e.g: Thing, Tai",
+  "Place, Terra Firma"
 
 ]
 
@@ -53,33 +55,47 @@ function changeScene(){
 
 
 if(queryInputContainer.style.display != "none"){
-    changePlaceHolder()
-}   
+  changePlaceHolder()
+  }
+addEventListener("keydown", (event) => {
+  if(Qtextinput.value.trim().length == 0){
+      QInputPlaceholder.style.visibility = "visible"
+      QInputPlaceholder.style.zIndex = "1"
+    } else{
+      QInputPlaceholder.style.visibility = "hidden"
+      QInputPlaceholder.style.zIndex= "-10"
+    }
+})
 
-// addEventListener("mousemove", (event) => {
-//   console.log("move")
+addEventListener("mousemove", (event) => {
+  if(Qtextinput.value.trim().length == 0){
+      QInputPlaceholder.style.visibility = "visible"
+      QInputPlaceholder.style.zIndex = "1"
+    } else{
+      QInputPlaceholder.style.visibility = "hidden"
+      QInputPlaceholder.style.zIndex= "-10"
+    }
+})
 
-// })
 
 
 
 function changePlaceHolder(){
-
   let i = 0
   console.log(i)
 
-    const IntervalID = setInterval(function(){
-
-      if(i < Qplaceholder.length-1){
-        i++;
-        Qtextinput.placeholder = Qplaceholder[i]
+  const IntervalID = setInterval(function(){
+    
+    if(i < Qplaceholder.length-1){
+      i++;
+      QInputPlaceholder.innerText = Qplaceholder[i]
         
-      }
-      else{
-        i=0;
-        Qtextinput.placeholder = Qplaceholder[i]
-      }
+    }
+    else{
+      i=0;
+      QInputPlaceholder.innerText = Qplaceholder[i]
+    }
 
-    },3000);
+  },3000);
 
 }

@@ -1,3 +1,16 @@
+:root {
+    --dullblue:#36499d;
+    --satblue:#003fff;
+    --sattyell0w:#faf100;
+    --dullyellow:#dce11e;
+    --litegray:#e5e5e5;
+    --darkgray: #212121
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
 
 @font-face {
   font-family: Canon;
@@ -38,7 +51,7 @@ body{
 
 h1{
   text-transform: uppercase;
-  font-family: Canon;
+  font-family: "Arial Black", "Arial Bold", Gadget, sans-serif;
   font-size: 3rem;
 }
 
@@ -63,6 +76,10 @@ p{
 
 ::view-transition-group(NavBar){
   animation: none;
+}
+
+.blue{
+  color: var(--dullblue);
 }
 
 /* -----------------END OF GENERALS----------------- */
@@ -216,8 +233,17 @@ p{
   font-style: normal;
 }
 
-/* -----------------END OF Character styling----------------- */
-
+/* -----------------INDEX STYLING----------------- */
+.darkBackground{
+  position:fixed;
+  height:100%;
+  width: 100%;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  background-color: var(--darkgray);
+  z-index: -1;
+}
 
 .inputtext{
   font-size: 2rem;
@@ -265,8 +291,8 @@ p{
 
 .leftcontainer{
   padding: 2rem;
-  background-color: grey;
-  width: 45vw;
+  background-color: var(--litegray);
+  width: 42vw;
 }
 
 .duocontainer{
@@ -303,7 +329,7 @@ h2{
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  font-size: 10rem;
+  font-size: clamp(5rem,8vw,8rem);
 }
 
 #queryInputContainer{
@@ -319,7 +345,27 @@ h2{
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  font-size: 10rem;
+  font-size: clamp(5rem,8vw,8rem);
+  width: 60rem;
+}
+
+#QInputPlaceholder{
+  pointer-events: none;
+  position: absolute;
+  color: rgb(255, 208, 1);
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: clamp(5rem,8vw,8rem);
+  width: 60rem;
+
+  animation-name: fadeinfadeout;
+  animation-duration: 3s;
+  animation-timing-function: ease;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 .greySideBar{
@@ -389,29 +435,31 @@ h2{
   font-optical-sizing: auto;
   font-weight: 100;
   font-style: normal;
-  font-size: 3rem;
+  font-size: clamp(1rem, 3vh,3rem);
   background-color: transparent;
   border: 0px;
   color:blue;
 }
 
 .minimalistButtonContainer{
+  position: absolute;
   margin-left: 5rem;
   width: 8rem;
   height: 10rem;
+  bottom:clamp(1rem,10vh,20rem);
 }
 
 .QcornerText{
   position: absolute;
-  bottom:20rem;
+  bottom:clamp(1rem,10vh,20rem);
   right: 5rem;
-  width: 50rem;
-  height:10rem;
+  width: clamp(20rem,35vw,50rem);
+  height:fit-content;
   font-family: "Space Grotesk", sans-serif;
   font-optical-sizing: auto;
   font-weight: 100;
   font-style: normal;
-  font-size: 3rem;
+  font-size: clamp(1rem, 3vh,3rem);
   background-color: transparent;
   border: 0px;
   color:blue;
