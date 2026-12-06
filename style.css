@@ -493,7 +493,7 @@ h2{
 
 .topbar{
   /* gap: 10vw; */
-  background-color:cornflowerblue;
+  background-color: var(--dullblue);
   position: absolute;
   width: 100vw;
   height: 6rem;
@@ -537,7 +537,7 @@ h2{
 }
 
 .topbarmobile{
-  background-color:cornflowerblue;
+  background-color: var(--dullblue);
   position: absolute;
   width: 100vw;
   height: 5rem;
