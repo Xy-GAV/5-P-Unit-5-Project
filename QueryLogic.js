@@ -1,6 +1,7 @@
 const queryInputContainer = document.getElementById("queryInputContainer")
 const Qtextinput = document.getElementById("Qtextinput")
 const QInputPlaceholder = document.getElementById("QInputPlaceholder")
+const submitbutton = document.getElementById("submitbutton")
 
 let name = " "
 let activeChara = " "
@@ -13,8 +14,7 @@ let Qplaceholder = [
   "Place",
   "Thing",
   "e.g: Thing, Tai",
-  "Place, Terra Firma"
-
+  "Place, TerraFirma"
 ]
 
 
@@ -57,28 +57,18 @@ function changeScene(){
 if(queryInputContainer.style.display != "none"){
   changePlaceHolder()
   }
-addEventListener("keydown", (event) => {
-  if(Qtextinput.value.trim().length == 0){
+
+addEventListener("input", (event) => {
+  if(Qtextinput.value.length == 0){
       QInputPlaceholder.style.visibility = "visible"
       QInputPlaceholder.style.zIndex = "1"
+      submitbutton.style.animationName = "QslideUp"
     } else{
+      submitbutton.style.animationName = "QslideDown"
       QInputPlaceholder.style.visibility = "hidden"
       QInputPlaceholder.style.zIndex= "-10"
     }
 })
-
-addEventListener("mousemove", (event) => {
-  if(Qtextinput.value.trim().length == 0){
-      QInputPlaceholder.style.visibility = "visible"
-      QInputPlaceholder.style.zIndex = "1"
-    } else{
-      QInputPlaceholder.style.visibility = "hidden"
-      QInputPlaceholder.style.zIndex= "-10"
-    }
-})
-
-
-
 
 function changePlaceHolder(){
   let i = 0

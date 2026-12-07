@@ -281,12 +281,12 @@ p{
 }
 
 #titletext{
-  background-image: url(EdisonCanonLogo.PNG);
+  background-image: url(Images/EdisonCanonLogo.png);
   background-color: transparent;
   background-size: contain;
   background-repeat: no-repeat;
   width: 40vw;
-  height: 50vh;
+  aspect-ratio: 2.9/1;
 }
 
 .leftcontainer{
@@ -447,6 +447,25 @@ h2{
   width: 8rem;
   height: 10rem;
   bottom:clamp(1rem,10vh,20rem);
+}
+
+#submitbutton{
+  animation-fill-mode: forwards;
+  /* animation-name: QslideUp; */
+  animation-duration: 3s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+}
+
+@keyframes QslideDown{
+  0% {transform: translateY(0);}
+  100% {transform: translateY(-250px);}
+}
+
+@keyframes QslideUp{
+  0% {transform: translateY(-250px);}
+  100% {transform: translateY(0);}
 }
 
 .QcornerText{
