@@ -57,7 +57,7 @@ h1{
 
 p{
   font-size: xx-large;
-  font-family: "Poiret One", sans-serif;
+  font-family: "Space Grotesk", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
@@ -156,8 +156,8 @@ p{
   animation-duration: 1s;
   animation-timing-function: ease;
   animation-iteration-count: 1;
-  animation-direction: normal;
-  animation-fill-mode: both;
+  animation-direction: alternate;
+  animation-fill-mode: forwards;
 }
 
 .CDcase{
@@ -443,22 +443,19 @@ h2{
 
 .minimalistButtonContainer{
   position: absolute;
-  margin-left: 5rem;
+  margin-left: clamp(.5rem,3vw,5rem);
   width: 8rem;
   height: 10rem;
   bottom:clamp(1rem,10vh,20rem);
 }
 
 #submitbutton{
-  animation-fill-mode: forwards;
-  /* animation-name: QslideUp; */
-  animation-duration: 3s;
-  animation-timing-function: ease;
-  animation-iteration-count: 1;
-  animation-direction: normal;
+  transform: translateY(0px);
+  transition: transform 1s ease-in-out;
+  
 }
 
-@keyframes QslideDown{
+/* @keyframes QslideDown{
   0% {transform: translateY(0);}
   100% {transform: translateY(-250px);}
 }
@@ -466,12 +463,12 @@ h2{
 @keyframes QslideUp{
   0% {transform: translateY(-250px);}
   100% {transform: translateY(0);}
-}
+} */
 
 .QcornerText{
   position: absolute;
   bottom:clamp(1rem,10vh,20rem);
-  right: 5rem;
+  right: clamp(.5rem,3vw,5rem);
   width: clamp(20rem,35vw,50rem);
   height:fit-content;
   font-family: "Space Grotesk", sans-serif;

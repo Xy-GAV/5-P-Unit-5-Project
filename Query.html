@@ -17,48 +17,49 @@
     <div class="whiteBackground"></div>
     
     
-    
+    <div id="QueryIndex">
+        <div id="queryInputContainer">
+            <div style="height: fit-content;">
+                <h2>Query:</h2>
+            </div>
 
-    <div id="queryInputContainer">
-        <div style="height: fit-content;">
-            <h2>Query:</h2>
+            <div style="height: fit-content;">
+                <div id="QInputPlaceholder" >Enter Query</div>
+                <input type="text" id="Qtextinput">
+                
+            </div>
         </div>
 
-        <div style="height: fit-content;">
-            <div id="QInputPlaceholder" >Enter Query</div>
-            <input type="text" id="Qtextinput">
-             
+        <div class="minimalistButtonContainer">
+            <button id="submitbutton" class="minimalistButton" onclick="submitfunc()">Submit</button>
+            <a href="index.html">
+                <button class="minimalistButton">Home</button>
+            </a>
+            <button class="minimalistButton">Objective</button>
+        </div>
+
+        <div class="QcornerText">
+            Hi, I'm Tai! Welcome to the Retrolouges. The data repository for ██████████████, ongoing as ████ ██████████ continues. Welcome, Master ████████!
         </div>
     </div>
 
-    <div class="minimalistButtonContainer">
-        <button id="submitbutton" class="minimalistButton" onclick="submitfunc()">Submit</button>
-        <a href="index.html">
-            <button class="minimalistButton">Home</button>
-        </a>
-        <button class="minimalistButton">Objective</button>
-    </div>
-
-    <div class="QcornerText">
-        Hi, I'm Tai! Welcome to the Retrolouges. The data repository for ██████████████, ongoing as ████ ██████████ continues. Welcome, Master ████████!
-    </div>
-    
-
-    <!-- <div class="QueryTitle">
+    <div id="QueryPage">
+        <div class="QueryTitle">
         Inquiry: <span>Saint Bernard</span>
-    </div>
+        </div>
 
-    <div class="greySideBar">
-        <span class="bold">Recent Searches</span>
-        <br>Saint Bernard
-        <br>Person, Saint Bernard
-        <br>Person, Bernard
-        <br>Person, Banner
-        <br>Person, Igneus Rock
+        <div class="greySideBar">
+            <span class="bold">Recent Searches</span>
+            <br>Saint Bernard
+            <br>Person, Saint Bernard
+            <br>Person, Bernard
+            <br>Person, Banner
+            <br>Person, Igneus Rock
+        </div>
+        <div class="blackTxtPrompt"></div>
     </div>
-
-    <div class="blackTxtPrompt"></div>
-     -->
+    
+    
 
      <script src="QueryLogic.js"></script>
 </body>

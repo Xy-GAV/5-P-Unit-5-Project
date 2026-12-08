@@ -51,10 +51,21 @@ function changeScene(){
     recognized = false
   }
   console.log(recognized)
+
+  if(recognized === true){
+    document.getElementById("QueryIndex").style.display = "none"
+    document.getElementById("QueryPage").style.display = "block"
+    
+  }else{
+    document.getElementById("QueryIndex").style.display = "block"
+    document.getElementById("QueryPage").style.display = "none"
+  }
 }
 
 
+
 if(queryInputContainer.style.display != "none"){
+  document.getElementById("QueryPage").style.display = "none"
   changePlaceHolder()
   }
 
@@ -62,11 +73,11 @@ addEventListener("input", (event) => {
   if(Qtextinput.value.length == 0){
       QInputPlaceholder.style.visibility = "visible"
       QInputPlaceholder.style.zIndex = "1"
-      submitbutton.style.animationName = "QslideUp"
+      submitbutton.style.transform = "translateY(0px)"
     } else{
-      submitbutton.style.animationName = "QslideDown"
       QInputPlaceholder.style.visibility = "hidden"
       QInputPlaceholder.style.zIndex= "-10"
+      submitbutton.style.transform = "translateY(-250px)"
     }
 })
 
