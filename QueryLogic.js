@@ -39,12 +39,21 @@ function changeScene(){
     recognized = true
     activeChara = "Hypothesis"
     console.log("Hype scene")
-    
   }
   else if(name.toLowerCase()==="cardinal" || name.toLowerCase()==="cardinal direction" || name.toLowerCase()==="cardinal direction, pol" || name.toLowerCase()==="son of polaris"){
     recognized = true
     activeChara = "Cardinal Direction"
     console.log("Cardinal scene")
+  }
+  else if(name.toLowerCase()==="hypothetical statement" || name.toLowerCase()==="hypothetical statement, sol"){
+    recognized = true
+    activeChara = "Hypothetical Statement"
+    console.log("hyp state scene")
+  }
+  else if(name.toLowerCase()==="saint bernard" || name.toLowerCase()==="bernard" || name.toLowerCase()==="banner"){
+    recognized = true
+    activeChara = "Saint Bernard"
+    console.log("Saint Bernard scene")
   }
   else{
     activeChara = " ";
@@ -55,8 +64,10 @@ function changeScene(){
   if(recognized === true){
     document.getElementById("QueryIndex").style.display = "none"
     document.getElementById("QueryPage").style.display = "block"
+    document.getElementById("InquirySubject").innerText = activeChara
     
   }else{
+    document.getElementById("InquirySubject").innerText = " "
     document.getElementById("QueryIndex").style.display = "block"
     document.getElementById("QueryPage").style.display = "none"
   }

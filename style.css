@@ -369,19 +369,34 @@ h2{
 }
 
 .greySideBar{
-  padding-top:clamp(5rem,10vw,18rem);
-  padding-left:4rem;
+  /* padding-top:clamp(5rem,13vw,25rem);
+  padding-left:4rem; */
+  /* display: flex;
+  justify-content: center; */
   position: absolute;
   height: 100vh;
   width: 30vw;
-  position: absolute;
   background-color: black;
+}
+
+.greySideBarTxt{
+  position: absolute;
+  display: block;
+  line-height: clamp(2rem,6vw,5rem);
+  width: 25vw;
   color: yellow;
   font-family: "Space Grotesk", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  font-size: clamp(2rem,4vw,4rem);
+  font-size: clamp(1rem,3vw,4rem);
+}
+
+.Qnonodonttouch{
+  height: clamp(3rem, 7vw, 12rem);
+  z-index: 0;
+  width: 100vw;
+  margin: 0px;
 }
 
 .bold{
@@ -389,9 +404,9 @@ h2{
 }
 
 .blackTxtPrompt{
+  position: absolute;
   height: 30vh;
   width:100vw;
-  position:absolute;
   bottom:0;
   background: #000000;
   background: -webkit-linear-gradient(0deg,rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.66) 100%);
