@@ -66,6 +66,22 @@ function changeScene(){
     document.getElementById("QueryIndex").style.display = "none"
     document.getElementById("QueryPage").style.display = "block"
     document.getElementById("InquirySubject").innerText = activeChara
+
+    if(CSS.supports("translate", "random(-30px,30px)","random(-30px,30px)")){
+      console.log("random is supported")
+    } else{
+      console.log("random not supported.")
+      
+      const pearls = document.querySelectorAll(".pearl")
+      pearls.forEach((pearls) => {
+        let ranY = getRandomInt(-30,30)
+        let ranX = getRandomInt(-30,30)
+        console.log(ranY)
+        pearls.style.transform = `translateY(${ranY}px)`
+        pearls.style.transform = `translateX(${ranX}px)`
+      });
+
+    }
     
   }else{
     document.getElementById("InquirySubject").innerText = " "
@@ -74,7 +90,11 @@ function changeScene(){
   }
 }
 
-
+function getRandomInt(min, max) {
+    min = Math.ceil(min);
+    max = Math.floor(max);
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+}
 
 
 

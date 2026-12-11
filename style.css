@@ -373,10 +373,14 @@ h2{
   height: 2rem;
   background: radial-gradient(circle, rgba(255, 255, 255, 1) 0%, rgba(220, 237, 206, 1) 50%, rgba(166, 163, 136, 1) 100%);
   border-radius: 50%;
+  transform: translate(random(-30px,30px),random(-30px,30px));
 }
 
 .pearlHolder{
   display:flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5vh;
   position: absolute;
   z-index: 10;
   top:5rem;
